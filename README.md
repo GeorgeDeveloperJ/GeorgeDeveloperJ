@@ -14,11 +14,11 @@
 ### Recent work
 
 <!-- activity:start -->
-- 2026-12-04 · Pushed to [GeorgeDeveloperJ/dot-files](https://github.com/GeorgeDeveloperJ/dot-files/commit/c690e05d0e4cb4ab46c7361c6a89b98c37313194)
-- 2026-12-03 · Pushed to [GeorgeDeveloperJ/dot-files](https://github.com/GeorgeDeveloperJ/dot-files/commit/c5d71dcede799fd163a7b29722736e4c44f8b26c)
-- 2026-12-03 · Pushed to [GeorgeDeveloperJ/dot-files](https://github.com/GeorgeDeveloperJ/dot-files/commit/ebb0e9ec5463070bc55736e894a9ef2544b20fdc)
-- 2026-11-22 · Pushed to [GeorgeDeveloperJ/habits-tracker](https://github.com/GeorgeDeveloperJ/habits-tracker/commit/00cebf19393e98f26bc10ca62aec7b4d354cf9d3)
-- 2026-11-22 · Pushed to [GeorgeDeveloperJ/habits-tracker](https://github.com/GeorgeDeveloperJ/habits-tracker/commit/b84a78f6232a7a7631b4c4ae7ed43903fd16931a)
+- 2026-12-12 · Pushed to [GeorgeDeveloperJ/quiz-ia](https://github.com/GeorgeDeveloperJ/quiz-ia/commit/8ff9f7e90205719abc635e6abfe28fbc6d498765)
+- 2026-12-12 · Updated a pull request in [GeorgeDeveloperJ/quiz-ia](https://github.com/GeorgeDeveloperJ/quiz-ia/pull/19)
+- 2026-12-12 · Updated a pull request in [GeorgeDeveloperJ/quiz-ia](https://github.com/GeorgeDeveloperJ/quiz-ia/pull/18)
+- 2026-12-12 · Updated a pull request in [GeorgeDeveloperJ/quiz-ia](https://github.com/GeorgeDeveloperJ/quiz-ia/pull/18)
+- 2026-12-12 · Updated a pull request in [GeorgeDeveloperJ/quiz-ia](https://github.com/GeorgeDeveloperJ/quiz-ia/pull/17)
 <!-- activity:end -->
 
 ---
